@@ -1,0 +1,15 @@
+# 녹음본 / 연습 기록 (개인 음성·개인정보 포함 가능)
+*.wav
+*.mp3
+*.m4a
+OPIc_Records/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
